@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>2,948</h3><sub>open ai and machine learning jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-01</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>2,951</h3><sub>open ai and machine learning jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-01</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-01 16:18 UTC</sub>
+<sub>Snapshot 2026-12-01 20:18 UTC</sub>
 
 </div>
 
@@ -50,11 +50,23 @@ For ML engineers, AI researchers, and applied AI builders, this list is a fresh 
 
 ## Open jobs
 
-**2,948 open ai and machine learning jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-01 16:18 UTC.** Apply links go to the employer's career page or hiring system.
+**2,951 open ai and machine learning jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-01 20:18 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| AI Engineer | texascapitalbank | Richardson, TX |  | 2026-12-01 | [Apply](https://texascapitalbank.wd12.myworkdayjobs.com/en-US/careers/job/Richardson-TX/AI-Engineer_JR106399) |
+| Computer Vision AI Engineer | bah | 4 Locations |  | 2026-12-01 | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/Colorado-Springs-CO/Computer-Vision-AI-Engineer_R0254515) |
+| 3D Computer Vision Engineer | bah | 2 Locations |  | 2026-12-01 | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/Rome-NY/XMLNAME-3D-Computer-Vision-Engineer_R0254517) |
+| Senior Applied AI Engineer | NVIDIA | 5 Locations |  | 2026-12-01 | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Applied-AI-Engineer_JR2021231-1) |
+| Distinguished Machine Learning Scientist, LLM Post-Training | netskope | United States |  | 2026-12-01 | [Apply](https://www.netskope.com/company/careers/open-positions/?gh_jid=8434767) |
+| Machine Learning Engineer Intern (2027 Summer U.S.) | moloco | Menlo Park, California, United States; Seattle, Washington, United St... |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/moloco/jobs/8220103003) |
+| Machine Learning Scientist, Protein Design | Lila Sciences | San Francisco, CA USA |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/lilasciences/jobs/4505107009) |
+| Agentic AI Engineer | Fervo Energy | Golden, CO, Houston, TX, Oakland, CA |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/fervoenergy/jobs/4528771009) |
+| AI Engineer | bseglobal | Brooklyn, NY 11232 |  | 2026-12-01 | [Apply](https://bkse.com/careers/job/8221248003?gh_jid=8221248003&gh_jid=8221248003) |
+| Staff Machine Learning Engineer, New Ventures | socure | Hub - San Francisco | $220k-260k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/socure/1308bc19-1316-4112-bd49-470bceff9447) |
+| Staff AI Engineer, New Ventures | socure | Hub - San Francisco | $220k-260k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/socure/9f8910cf-ccce-4cb0-82d0-6cc9261e67a9) |
+| Machine Learning Engineer | hadrian-automation | Los Angeles, CA | $215k-359k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/hadrian-automation/a4dd4748-9825-4090-885c-a79e475f8952) |
 | Senior Machine Learning Engineer | wirescreen | New York, NY | $180k-225k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/wirescreen/3a5f1985-b7bd-4286-bbca-f91fee9557a3) |
 | AI Tutor, Physics - Temporary | SpaceX | Remote, United States |  | 2026-12-01 | [Apply](https://boards.greenhouse.io/spacex/jobs/8946460002?gh_jid=8946460002) |
 | AI Tutor, Math - Temporary | SpaceX | Remote, United States |  | 2026-12-01 | [Apply](https://boards.greenhouse.io/spacex/jobs/8946457002?gh_jid=8946457002) |
@@ -81,7 +93,6 @@ For ML engineers, AI researchers, and applied AI builders, this list is a fresh 
 | Staff Perception Engineer - Safety-Critical Detection | rhoda-ai | Sunnyvale, CA |  | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/rhoda-ai/14d20736-2679-4975-9b83-d6d2967af99a) |
 | Sr/Staff Machine Learning Engineer, Pricing | mudflap | Palo Alto, CA | $240k-300k/yr | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/mudflap/ac5820f2-147b-4e6e-b621-c8a7adac312d) |
 | Applied AI Engineer, Prototyping, New York | Mistral AI | New York |  | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/mistral.ai/b7384773-a966-48ef-a92c-b64b6f70fd90) |
-| Machine Learning Engineer - SME | Fantom | McLean, VA |  | 2026-11-30 | [Apply](https://jobs.lever.co/fantom-corporation/c18e4501-b853-4397-a689-e5ff415a82ce) |
 | ML Engineer Internship | cocodelivery | LA | $300-400/day | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/cocodelivery/16c75d81-08af-4d95-8dfe-15fc0516b57a) |
 | Staff Applied AI Engineer, Agentic Systems | beaconai | San Carlos - Hybrid | $215k-235k/yr | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/beaconai/7c337a76-fa18-4382-9c97-0e5efd92edf7) |
 | AI/ML Engineer - Remote | aaaie | 47 Locations |  | 2026-11-30 | [Apply](https://aaaie.wd1.myworkdayjobs.com/en-US/csaacareers/job/Arizona---Home-Teleworkers/AI-ML-Engineer---Remote_R8078) |
@@ -130,8 +141,6 @@ For ML engineers, AI researchers, and applied AI builders, this list is a fresh 
 | Associate Director AI Engineering - Operations | AbbVie | North Chicago, IL, US |  | 2026-11-24 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017074706) |
 | Forward Deployed AI Engineer | procore | US - Texas - Austin |  | 2026-11-24 | [Apply](https://procore.wd12.myworkdayjobs.com/en-US/procore_external_careers/job/US---Texas---Austin/Forward-Deployed-AI-Engineer_R0019158-1) |
 | Lead Data/AI Engineering | att | Dallas, Texas |  | 2026-11-24 | [Apply](https://att.wd1.myworkdayjobs.com/en-US/attgeneral/job/Dallas-Texas/Lead-Data-AI-Engineering_R-129865) |
-| Agentic AI Engineer | bah | 2 Locations |  | 2026-11-24 | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/McLean-VA/Agentic-AI-Engineer_R0254128) |
-| Embedded AI and ML Engineer, Mid | bah | 2 Locations |  | 2026-11-24 | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/Lorton-VA/Embedded-AI-and-ML-Engineer--Mid_R0254162) |
 | Sr Staff Machine Learning Engineer | PayPal | San Jose, California, United States of America |  | 2026-11-24 | [Apply](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Sr-Staff-Machine-Learning-Engineer_R0139250-1) |
 | AI Engineer 5 (GenAI Platform Services) | Capital One | 5 Locations |  | 2026-11-24 | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/San-Jose-CA/AI-Engineer-5--GenAI-Platform-Services-_R1006497-1) |
 | AI Engineer 3 | Capital One | 5 Locations |  | 2026-11-24 | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/AI-Engineer-3_R1002474-1) |
@@ -186,6 +195,7 @@ For ML engineers, AI researchers, and applied AI builders, this list is a fresh 
 | Staff AI Engineer | CVS Health | GA - Work from home |  | 2026-11-21 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/GA---Work-from-home/Staff-AI-Engineer_R1109422) |
 | Applied AI Engineer | Visionist, Inc. | Columbia, MD, United States |  | 2026-11-20 | [Apply](https://jobs.jobvite.com/visionist/job/oqb8Afw3) |
 | AI Engineer\_Phoenix, AZ | Photon | United States |  | 2026-11-20 | [Apply](https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27537) |
+| Forward Deployed AI Engineer | circadiahealth | Salt Lake City, UT | $150k-250k/yr | 2026-11-20 | [Apply](https://jobs.lever.co/circadiahealth/00ecec3e-1057-4fd4-8ca7-ab49c83e2141) |
 | Junior AI Engineer | vertexservicepartners | Charlotte, NC 28211 |  | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/vertexservicepartners/jobs/4517555009) |
 | Senior Manager Forward Deployed AI Engineer | talkdesk2 | Bellevue |  | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/talkdesk2/jobs/8401303) |
 | Senior Forward Deployed AI Engineer | talkdesk2 | Bellevue |  | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/talkdesk2/jobs/8401153) |
@@ -195,16 +205,6 @@ For ML engineers, AI researchers, and applied AI builders, this list is a fresh 
 | Machine Learning Engineer | Workday | USA, CA, Pleasanton |  | 2026-11-20 | [Apply](https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/USA-CA-Pleasanton/Machine-Learning-Engineer_JR-0111548) |
 | AI Engineer - Agent Infrastructure & AI Workflow | TribalScale | Remote USA |  | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/tribalscale/jobs/4731215006) |
 | Senior AI Engineer | HubSpot | Remote - USA |  | 2026-11-20 | [Apply](https://www.hubspot.com/careers/jobs/8208410?gh_jid=8208410) |
-| AI Engineer | catchcreationllc | US |  | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/catchcreationllc/jobs/4517004009) |
-| AI Engineering Advisor | Blue Sky Innovators | Chantilly, VA |  | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/blueskyinnovators/jobs/5490916008) |
-| AI Engineer II | Hinge Health | San Francisco-HQ | $135k-200k/yr | 2026-11-20 | [Apply](https://jobs.ashbyhq.com/hinge-health/7564ec75-617b-4065-8da6-72210460a6ef) |
-| Forward Deployed AI Engineer | verizon | 2 Locations |  | 2026-11-20 | [Apply](https://verizon.wd12.myworkdayjobs.com/en-US/verizon-careers/job/Basking-Ridge-New-Jersey/Forward-Deployed-AI-Engineer_R-1102337-1) |
-| Senior Machine Learning Engineer, Decision Intelligence | Humana | Remote Nationwide |  | 2026-11-20 | [Apply](https://humana.wd5.myworkdayjobs.com/en-US/Humana_External_Career_Site/job/Remote-Nationwide/Senior-Machine-Learning-Engineer--Decision-Intelligence_R-437992) |
-| Lead Cyber AI Engineer | systemstechnologyresearch | San Diego, CA |  | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4730962006) |
-| Lead Cyber AI Engineer | systemstechnologyresearch | Melbourne, FL |  | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4730959006) |
-| Lead Cyber AI Engineer | systemstechnologyresearch | Arlington, VA |  | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4730958006) |
-| AI Engineer - CX | cisco | San Jose, California, US |  | 2026-11-20 | [Apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/San-Jose-California-US/AI-Engineer---CX_2031347-1) |
-| Machine Learning (ML) Bioengineer | LLNL | Livermore, CA, US |  | 2026-11-20 | [Apply](https://jobs.smartrecruiters.com/LLNL/3743990016986066) |
 <!-- JOBS_TABLE_END -->
 
 <details>
