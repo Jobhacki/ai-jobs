@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>2,363</h3><sub>open ai and machine learning jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-02</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>2,391</h3><sub>open ai and machine learning jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-02</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-02 04:18 UTC</sub>
+<sub>Snapshot 2026-12-02 08:18 UTC</sub>
 
 </div>
 
@@ -50,14 +50,15 @@ For ML engineers, AI researchers, and applied AI builders, this list is a fresh 
 
 ## Open jobs
 
-**2,363 open ai and machine learning jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-02 04:18 UTC.** Apply links go to the employer's career page or hiring system.
+**2,391 open ai and machine learning jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-02 08:18 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| AI Tutor, Oromo - Temporary | SpaceX | Remote, United States |  | 2026-12-02 | [Apply](https://boards.greenhouse.io/spacex/jobs/8946176002?gh_jid=8946176002) |
+| AI Tutor, Maltese - Temporary | SpaceX | Remote, United States |  | 2026-12-02 | [Apply](https://boards.greenhouse.io/spacex/jobs/8946178002?gh_jid=8946178002) |
+| AI Tutor, Latvian - Temporary | SpaceX | Remote, United States |  | 2026-12-02 | [Apply](https://boards.greenhouse.io/spacex/jobs/8946172002?gh_jid=8946172002) |
 | Manager, Applied AI Engineering (SMB & Mid-Market) | openai | San Francisco | $251k-335k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/openai/6af8c527-2ac7-4a17-8f4b-e8450eae2a85) |
-| Associate Machine Learning Engineer | Infleqtion | Chicago, Illinois, US |  | 2026-12-01 | [Apply](https://apply.workable.com/j/F1497F18F3) |
-| AI Engineer | redhorsecorp | Herndon, VA | $250k-295k/yr | 2026-12-01 | [Apply](https://jobs.lever.co/redhorsecorp/caa17b2d-5089-4c3f-9bd7-1c450c828dbb) |
 | Applied AI Engineer, Internal Automation | opensesame | Remote |  | 2026-12-01 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8435728?gh_jid=8435728) |
 | Intern, Machine Learning for Molecule Design (MS or PhD) | calicolabs | South San Francisco, CA |  | 2026-12-01 | [Apply](https://www.calicolabs.com/careers/?gh_jid=8967962002) |
 | Intern, Machine Learning for Medical Imaging and Genetics in Human Cohorts (MS... | calicolabs | South San Francisco, CA |  | 2026-12-01 | [Apply](https://www.calicolabs.com/careers/?gh_jid=8967959002) |
@@ -77,11 +78,8 @@ For ML engineers, AI researchers, and applied AI builders, this list is a fresh 
 | Staff AI Engineer, New Ventures | socure | Hub - San Francisco | $220k-260k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/socure/9f8910cf-ccce-4cb0-82d0-6cc9261e67a9) |
 | Machine Learning Engineer | hadrian-automation | Los Angeles, CA | $215k-359k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/hadrian-automation/a4dd4748-9825-4090-885c-a79e475f8952) |
 | Senior Machine Learning Engineer | wirescreen | New York, NY | $180k-225k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/wirescreen/3a5f1985-b7bd-4286-bbca-f91fee9557a3) |
-| AI Tutor, Physics - Temporary | SpaceX | Remote, United States |  | 2026-12-01 | [Apply](https://boards.greenhouse.io/spacex/jobs/8946460002?gh_jid=8946460002) |
-| AI Tutor, Math - Temporary | SpaceX | Remote, United States |  | 2026-12-01 | [Apply](https://boards.greenhouse.io/spacex/jobs/8946457002?gh_jid=8946457002) |
-| AI Tutor, Materials Science - Temporary | SpaceX | Remote, United States |  | 2026-12-01 | [Apply](https://boards.greenhouse.io/spacex/jobs/8946454002?gh_jid=8946454002) |
-| Machine Learning Engineering Technical Lead | rai | Cambridge, MA | $140.91k-326.04k/yr | 2026-11-30 | [Apply](https://jobs.lever.co/rai/f81d9938-fef7-4b81-8ec2-94658b79c982) |
-| Machine Learning Engineer - Reinforcement Learning | rai | Cambridge, MA | $140.91k-326.04k/yr | 2026-11-30 | [Apply](https://jobs.lever.co/rai/9c70a767-a960-42b8-9b8d-d8924261a518) |
+| Principal/Senior AI Engineer - Audio AI for Humanoid Robotics | cerence | Remote - USA |  | 2026-12-01 | [Apply](https://cerence.wd5.myworkdayjobs.com/en-US/cerence/job/Remote---USA/Principal-Senior-AI-Engineer---Audio-AI-for-Humanoid-Robotics_R0006051) |
+| Senior Machine Learning Engineer, Personalization | Spotify | New York, NY |  | 2026-11-30 | [Apply](https://jobs.lever.co/spotify/e06c4730-59e6-42d0-997c-1c51d863d33b) |
 | Principal Machine Learning Engineer | zscaler | Bellevue, Washington, USA; Santa Clara, California, USA |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5291928007) |
 | Agentic AI Engineer | Fervo Energy | Golden, CO, Houston, TX, Oakland, CA |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/fervoenergy/jobs/4522170009) |
 | Senior Machine Learning Engineer | striveworks | Raleigh-Durham, NC |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/striveworks/jobs/8215423003) |
@@ -109,7 +107,6 @@ For ML engineers, AI researchers, and applied AI builders, this list is a fresh 
 | Computer Vision Engineer – Features & Products | augmodo | United States |  | 2026-11-29 | [Apply](https://jobs.ashbyhq.com/augmodo/879425ea-4e62-43f5-a33a-26daf4645df8) |
 | Head of Machine Learning | playlab | Remote | $220k-260k/yr | 2026-11-28 | [Apply](https://jobs.ashbyhq.com/Playlab/ca5ab1ee-e98e-40ab-b131-56ac41a65088) |
 | Machine Learning Engineer (Mid-Level) | clera | San Francisco | $140k/yr | 2026-11-28 | [Apply](https://jobs.ashbyhq.com/Clera/e1643c90-3582-4f2d-b33a-8f62137d659b) |
-| Senior AI Engineer | healthcarerealty | Nashville, TN |  | 2026-11-28 | [Apply](https://healthcarerealty.wd501.myworkdayjobs.com/en-US/external_career_site/job/Nashville-TN/Senior-AI-Engineer_JR101119) |
 | Red Team Senior AI Engineer | All Cares | Tempe, AZ |  | 2026-11-27 | [Apply](https://allcares.breezy.hr/p/5a821b81bf4b-red-team-senior-ai-engineer) |
 | AI Engineer, AI/ML and Agent Harnessing (New Grad, 2027) | Scout AI | Sunnyvale, CA | $135k-190k/yr | 2026-11-26 | [Apply](https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed) |
 | Machine Learning Researcher | Ayo Semiconductor | Boston |  | 2026-11-25 | [Apply](https://jobs.ashbyhq.com/ayosemi/25ce1f36-356a-4a0e-95e0-24c3babb34ff) |
@@ -120,6 +117,7 @@ For ML engineers, AI researchers, and applied AI builders, this list is a fresh 
 | Machine Learning Engineer II | Rocket Lab Corporation | Tucson, AZ |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8034400003) |
 | GTM AI Engineer | LaunchDarkly | Remote - US |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/launchdarkly/jobs/8217232003) |
 | Senior Engineer, AI Engineering (R5450) | Shield AI | Remote | $163.2k-244.8k/yr | 2026-11-25 | [Apply](https://jobs.ashbyhq.com/shield/57573966-97d3-4831-ad54-d77b29628f4d) |
+| Principal/Senior AI Engineer - Audio AI: Audio Intelligence for Robotics and Au... | cerence | Remote - USA |  | 2026-11-25 | [Apply](https://cerence.wd5.myworkdayjobs.com/en-US/cerence/job/Remote---USA/Principal-Senior-AI-Engineer---Audio-AI--Audio-Intelligence-for-Robotics-and-Automation_R0006050) |
 | Machine Learning Engineer Intern | sambanovasystems | Austin, Texas, United States; San Jose, California, United States |  | 2026-11-25 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271395004) |
 | Senior AI Engineer | rvohealth | Remote- US |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/rvohealth/jobs/4758714005) |
 | Senior AI Engineer | rvohealth | Charlotte, North Carolina, United States |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/rvohealth/jobs/4758717005) |
@@ -132,7 +130,6 @@ For ML engineers, AI researchers, and applied AI builders, this list is a fresh 
 | Machine Learning Operations Engineer | Gifthealth Inc | Columbus, OH |  | 2026-11-24 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4690762) |
 | AI Engineer | Howmet Aerospace | Pittsburgh, PA, United States |  | 2026-11-24 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120703) |
 | AI Engineer - Scientific Intelligence and LLM Systems | Avery Dennison | Mentor, OH, US |  | 2026-11-24 | [Apply](https://jobs.smartrecruiters.com/AveryDennison/744000163552489) |
-| Senior Forward Deployed AI Engineer (Claude, AWS), NYC / SF Bay Area | provectus | New York, New York |  | 2026-11-24 | [Apply](https://jobs.lever.co/provectus/66d0d31f-c7b0-4ad6-a74d-39ab8fc4db66) |
 | Machine Learning Engineer | Nubank | Virginia |  | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/nubank/03eb3439-68a5-44fb-b42d-a12e44f6357c) |
 | Associate Director AI Engineering - Operations | AbbVie | North Chicago, IL, US |  | 2026-11-24 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017074706) |
 | Senior Scientific ML Engineer – Neural Operators, PINNs & Uncertainty Quantific... | voyagertechnologiesinc | Remote |  | 2026-11-24 | [Apply](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4519147009) |
@@ -147,7 +144,6 @@ For ML engineers, AI researchers, and applied AI builders, this list is a fresh 
 | Staff Applied AI Engineer | playlab | Remote |  | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/Playlab/1f97053e-2a60-44b4-a946-d2d2a9bcd4af) |
 | Applied AI Engineer, Mid-Market Enterprise | openai | San Francisco | $211k-278k/yr | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/openai/f568de05-d557-4e70-aa12-256c637c7ef5) |
 | AI Engineer | Ford Motor Company | Dearborn, MI, United States |  | 2026-11-23 | [Apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74499) |
-| Senior Forward Deployed AI Engineer / Solutions Architect (GenAI, AWS) | provectus | New York, New York |  | 2026-11-23 | [Apply](https://jobs.lever.co/provectus/aa7c9d45-9691-4b09-b531-85bd0071d2a7) |
 | 1206 - Mid AI Engineer | gofasti | Remote |  | 2026-11-23 | [Apply](https://careers.gofasti.com/job-application/6269309004?gh_jid=6269309004) |
 | 2027 Spring/Summer Intern, Computer Vision | samsungresearchamericainternship | 665 Clyde Avenue, Mountain View, CA, USA |  | 2026-11-23 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8955802002) |
 | Forward Deployment AI Engineer | lyratechgroup | New York City, NY |  | 2026-11-23 | [Apply](https://job-boards.greenhouse.io/lyratechgroup/jobs/5493113008) |
@@ -205,6 +201,10 @@ For ML engineers, AI researchers, and applied AI builders, this list is a fresh 
 | Senior Manager, Machine Learning Engineering Mgmt | ServiceNow | Santa Clara, California, US |  | 2026-11-19 | [Apply](https://jobs.smartrecruiters.com/ServiceNow/744000162528418) |
 | Senior Machine Learning Engineer | ServiceNow | Santa Clara, California, US |  | 2026-11-19 | [Apply](https://jobs.smartrecruiters.com/ServiceNow/744000162529089) |
 | GTM AI Engineer | sproutsocial | Remote US |  | 2026-11-19 | [Apply](https://sproutsocial.com/careers/open-positions/8400299/?gh_jid=8400299) |
+| Computer Vision (AI/ML) Engineering Intern | scoutspace | Reston, VA - Remote |  | 2026-11-19 | [Apply](https://job-boards.greenhouse.io/scoutspace/jobs/5489231008) |
+| Applied AI Engineer | cais | New York, New York |  | 2026-11-19 | [Apply](https://job-boards.greenhouse.io/cais/jobs/8951218002) |
+| Senior Machine Learning Engineer | haystacknews | Fort Lauderdale Office |  | 2026-11-19 | [Apply](https://jobs.ashbyhq.com/haystacknews/2fba4e5e-40ec-4ed8-bd88-e47153db4757) |
+| AI Trainer - Primary Care Doctors - Japan | prolificacademicltd | Remote |  | 2026-11-19 | [Apply](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/5042315101) |
 <!-- JOBS_TABLE_END -->
 
 <details>
